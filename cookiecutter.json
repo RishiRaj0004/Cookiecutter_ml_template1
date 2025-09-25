@@ -1,0 +1,6 @@
+{
+  "project_name": "ML Experiment Tracking Project",
+  "repo_name": "experiment_tracking",
+  "author_name": "Your Name",
+  "description": "ML experiment tracking with MLflow + DVC"
+}
